@@ -1,0 +1,25 @@
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: bisque;
+    border: solid 3px blue;
+}
+
+.verde{
+    font-size: 56pt;
+    color: green;
+}
+.cabecalho img{
+    width: 150px;
+    height: auto;
+}
+
+.quadrAzul{
+    font-size:15px;
+    padding: 20px;
+    height: 20px;
+    color: black;
+    background-color: lightskyblue;
+    
+}
